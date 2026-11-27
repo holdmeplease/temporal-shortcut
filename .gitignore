@@ -1,0 +1,24 @@
+# ---- OS / Editor ----
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+
+# ---- Python ----
+__pycache__/
+
+# ---- Large artifacts: keep OUT of git ----
+# Data / datasets
+data/
+datasets/
+# Model checkpoints / weights
+checkpoints/
+weights/
+# Results stay out of git
+results/
+
+# ---- Logs ----
+*.log
+logs/
